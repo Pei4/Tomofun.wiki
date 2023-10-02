@@ -1,5 +1,4 @@
-# Tomofun Project Wiki
-## Stakeholders
+# Stakeholders
 1. Managers
     - CFO: Ken
     - Finance, ERP project manager: Eric
@@ -11,15 +10,15 @@
     - Operation: Liane, Wendy, Serena
     - IT: Roy
 
-## Important Change in 2023R1
+# Important Change in 2023R1
 - Activate "Disable Automatic Tax Calculation" for Order Type "FA" and "SP"
   - Be aware
     - Tax Calculation Mode in **Customer**, **Customer Location** and **Taxes** need to be "Tax Setting" or "Exclusive"
     - For those Marketplaces whose tax should be calculated automatically by the system, the "Tax Calculation" in **Marketplace Preference - Amazon / Shopify** should be checked
       - The system will uncheck the "Disable Automatic Tax Calculation" in Finance tab for those specific orders
 
-## Customizations
-### 1. EC Transactions & Payments  
+# Customizations
+## 1. EC Transactions & Payments  
 - Roy calls Amazon / Shopify API (JSON) into **Amazon / Shopify API Interface**
 - Automation Schedule translate JSON into table in **Amazon / Shopify Transactions**
   - [Translation Spec](https://1drv.ms/x/s!AhdB9H8nvN7jhpMdhlkuydLqJOqQ5Q?e=ThoZri)
@@ -29,7 +28,7 @@
 - Eric manually upload Payment into **Amazon / Shopify Payment Upload**
   - Process Amazon Payment [Spec](https://1drv.ms/w/s!AhdB9H8nvN7jhpJQ9h4UAiWxF3N6aA?e=9gLJes)
   - Process Shopify Payment [Spec](https://1drv.ms/w/s!AhdB9H8nvN7jhop5MaOmAI1S0UbbGw?e=Urkpcw) (Include ShopifyPay, AmazonPay, PayPal, JP-NP, JP-Docomo)
-### 2. Inventory Reconciliation
+## 2. Inventory Reconciliation
 - PSI Report
 - Daily Inventory & Reconciliation
 - FBA IN Report
