@@ -1,15 +1,15 @@
 # Tomofun Project Wiki
 ## Stakeholders
-### Managers
-- CFO: Ken
-- Finance, ERP project manager: Eric
-- Business Process: Tina
-- Operation: Dennis
-### Staffs
-- Finance: Mia
-- Business Process: Justin
-- Operation: Liane, Wendy, Serena
-- IT: Roy
+1. Managers
+    - CFO: Ken
+    - Finance, ERP project manager: Eric
+    - Business Process: Tina
+    - Operation: Dennis
+2. Staffs
+    - Finance: Mia
+    - Business Process: Justin
+    - Operation: Liane, Wendy, Serena
+    - IT: Roy
 
 ## Important Change in 2023R1
 - Activate "Disable Automatic Tax Calculation" for Order Type "FA" and "SP"
