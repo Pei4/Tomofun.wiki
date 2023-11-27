@@ -15,7 +15,7 @@
   - Be aware
     - Tax Calculation Mode in **Customer**, **Customer Location** and **Taxes** need to be "Tax Setting" or "Exclusive"
     - For those Marketplaces whose tax should be calculated automatically by the system, the "Tax Calculation" in **Marketplace Preference - Amazon / Shopify** should be checked
-      - The system will uncheck the "Disable Automatic Tax Calculation" in Finance tab for those specific orders
+      - The customization will uncheck the "Disable Automatic Tax Calculation" in Finance tab for those specific orders
 
 # Customizations
 ## 1. EC Transactions & Payments  
